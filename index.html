@@ -1,0 +1,1554 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hérold MALONGA - Cabinet d'avocats</title>
+    <meta
+      name="description"
+      content="Cabinet d'avocats spécialisé en droit des affaires, OHADA, droit des sociétés et contentieux en Afrique centrale."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./translations.js"></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="header-content">
+          <a href="#" class="logo">
+            <div class="logo-icon">
+              <img
+                src="./Gemini_Generated_Image_an8vbkan8vbkan8v.png"
+                alt="Hérold MALONGA Logo"
+              />
+            </div>
+          </a>
+
+          <nav class="nav" id="mobileNav">
+            <a href="#" class="nav-link" data-i18n="nav.home">Accueil</a>
+            <a href="#expertise" class="nav-link" data-i18n="nav.expertise"
+              >Expertise</a
+            >
+            <a href="#valeurs" class="nav-link" data-i18n="nav.values"
+              >Valeurs</a
+            >
+            <a href="#avocats" class="nav-link" data-i18n="nav.about"
+              >À propos</a
+            >
+            <a href="#contact" class="nav-link" data-i18n="nav.contact"
+              >Contact</a
+            >
+          </nav>
+
+          <button class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="header-actions">
+            <div class="language-selector">
+              <button class="language-btn" id="languageBtn">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M11 8C11 8.69375 10.9625 9.3625 10.8969 10H5.10313C5.03438 9.3625 5 8.69375 5 8C5 7.30625 5.0375 6.6375 5.10313 6H10.8969C10.9656 6.6375 11 7.30625 11 8ZM11.9 6H15.7469C15.9125 6.64062 16 7.30937 16 8C16 8.69063 15.9125 9.35938 15.7469 10H11.9C11.9656 9.35625 12 8.6875 12 8C12 7.3125 11.9656 6.64375 11.9 6ZM15.4187 5H11.7719C11.4594 3.00312 10.8406 1.33125 10.0437 0.2625C12.4906 0.909375 14.4812 2.68438 15.4156 5H15.4187ZM10.7594 5H5.24062C5.43125 3.8625 5.725 2.85625 6.08437 2.04063C6.4125 1.30313 6.77812 0.76875 7.13125 0.43125C7.48125 0.1 7.77187 0 8 0C8.22813 0 8.51875 0.1 8.86875 0.43125C9.22187 0.76875 9.5875 1.30313 9.91562 2.04063C10.2781 2.85313 10.5687 3.85938 10.7594 5ZM4.22813 5H0.58125C1.51875 2.68438 3.50625 0.909375 5.95625 0.2625C5.15938 1.33125 4.54063 3.00312 4.22813 5ZM0.253125 6H4.1C4.03437 6.64375 4 7.3125 4 8C4 8.6875 4.03437 9.35625 4.1 10H0.253125C0.0875 9.35938 0 8.69063 0 8C0 7.30937 0.0875 6.64062 0.253125 6ZM6.08437 13.9563C5.72187 13.1438 5.43125 12.1375 5.24062 11H10.7594C10.5687 12.1375 10.275 13.1438 9.91562 13.9563C9.5875 14.6938 9.22187 15.2281 8.86875 15.5656C8.51875 15.9 8.22813 16 8 16C7.77187 16 7.48125 15.9 7.13125 15.5688C6.77812 15.2313 6.4125 14.6969 6.08437 13.9594V13.9563ZM4.22813 11C4.54063 12.9969 5.15938 14.6688 5.95625 15.7375C3.50625 15.0906 1.51875 13.3156 0.58125 11H4.22813ZM15.4187 11C14.4812 13.3156 12.4938 15.0906 10.0469 15.7375C10.8438 14.6688 11.4594 12.9969 11.775 11H15.4187Z"
+                    fill="#374151"
+                  />
+                </svg>
+                <span id="currentLang">FR</span>
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 12 12"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.47036 9.52974C5.76333 9.82271 6.23911 9.82271 6.53208 9.52974L11.0321 5.02974C11.325 4.73677 11.325 4.26099 11.0321 3.96802C10.7391 3.67505 10.2633 3.67505 9.97036 3.96802L6.00005 7.93833L2.02974 3.97036C1.73677 3.67739 1.26099 3.67739 0.968018 3.97036C0.675049 4.26333 0.675049 4.73911 0.968018 5.03208L5.46802 9.53208L5.47036 9.52974Z"
+                    fill="#374151"
+                  />
+                </svg>
+              </button>
+              <div class="language-dropdown" id="languageDropdown">
+                <button class="language-option" data-lang="fr">
+                  <span class="lang-flag">🇫🇷</span>
+                  <span class="lang-name">Français</span>
+                  <span class="lang-check">✓</span>
+                </button>
+                <button class="language-option" data-lang="en">
+                  <span class="lang-flag">🇬🇧</span>
+                  <span class="lang-name">English</span>
+                  <span class="lang-check">✓</span>
+                </button>
+              </div>
+            </div>
+            <a href="#contact">
+              <button class="btn btn-primary" data-i18n="consultation">
+                Consultation
+              </button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-label">
+            <div class="hero-label-line"></div>
+            <span data-i18n="hero.label"
+              >Expertise juridique, proximité client et rayonnement
+              international</span
+            >
+          </div>
+          <h1 class="hero-title" data-i18n="hero.title">
+            Excellence juridique<br />& conseil stratégique
+          </h1>
+          <p class="hero-description" data-i18n="hero.description">
+            Cabinet d\'avocats spécialisé en droit OHADA, droit des affaires<br />et
+            contentieux en Afrique centrale
+          </p>
+          <div class="hero-buttons">
+            <a href="#contact">
+              <button class="btn btn-gold" data-i18n="hero.cta1">
+                Prendre rendez-vous
+              </button>
+            </a>
+            <a href="#expertise">
+              <button class="btn btn-outline-white" data-i18n="hero.cta2">
+                Nos expertises
+              </button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-number">17</div>
+            <div class="stat-label" data-i18n="stats.stat1">Pays OHADA</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">200+</div>
+            <div class="stat-label" data-i18n="stats.stat2">
+              Emplois sauvegardés
+            </div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">8</div>
+            <div class="stat-label" data-i18n="stats.stat3">
+              Domaines d\'expertise
+            </div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">95%</div>
+            <div class="stat-label" data-i18n="stats.stat4">
+              Taux de réussite
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section class="expertise" id="expertise">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">
+            <div class="section-label-line"></div>
+            <span data-i18n="expertiseSection.label"
+              >NOS DOMAINES D\'EXPERTISE</span
+            >
+            <div class="section-label-line"></div>
+          </div>
+          <h2 class="section-title" data-i18n="expertiseSection.title">
+            Un accompagnement sur mesure<br />pour chaque enjeu juridique
+          </h2>
+          <p
+            class="section-description"
+            data-i18n="expertiseSection.description"
+          >
+            Nous mobilisons rapidement nos ressources pour défendre avec rigueur
+            et efficacité les intérêts qui nous sont confiés, grâce à un réseau
+            solide de correspondants en Afrique, Europe, Asie et Amérique.
+          </p>
+        </div>
+
+        <div class="expertise-grid">
+          <!-- OHADA -->
+          <div class="expertise-card" data-expertise="ohada">
+            <div class="expertise-icon">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 2L2 7L12 12L22 7L12 2Z"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M2 17L12 22L22 17"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M2 12L12 17L22 12"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="expertise-title" data-i18n="expertise.ohada.title">
+              Droit OHADA
+            </h3>
+            <p
+              class="expertise-description"
+              data-i18n="expertise.ohada.description"
+            >
+              Accompagnement dans l'espace OHADA : structuration
+              d'implantations, contentieux transfrontaliers et opérations dans
+              les 17 pays membres.
+            </p>
+            <button class="expertise-btn" data-i18n="expertise.ohada.button">
+              En savoir plus →
+            </button>
+          </div>
+
+          <!-- Sociétés -->
+          <div class="expertise-card" data-expertise="societes">
+            <div class="expertise-icon">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 9L12 2L21 9V20C21 20.5304 20.7893 21.0391 20.4142 21.4142C20.0391 21.7893 19.5304 22 19 22H5C4.46957 22 3.96086 21.7893 3.58579 21.4142C3.21071 21.0391 3 20.5304 3 20V9Z"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 22V12H15V22"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="expertise-title" data-i18n="expertise.societes.title">
+              Droit des sociétés
+            </h3>
+            <p
+              class="expertise-description"
+              data-i18n="expertise.societes.description"
+            >
+              Constitution, secrétariat juridique, fusion-acquisition et gestion
+              des contentieux entre actionnaires à toutes les étapes.
+            </p>
+            <button class="expertise-btn" data-i18n="expertise.ohada.button">
+              En savoir plus →
+            </button>
+          </div>
+
+          <!-- Commercial -->
+          <div class="expertise-card" data-expertise="commercial">
+            <div class="expertise-icon">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M20 7H4C2.89543 7 2 7.89543 2 9V19C2 20.1046 2.89543 21 4 21H20C21.1046 21 22 20.1046 22 19V9C22 7.89543 21.1046 7 20 7Z"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M16 21V5C16 4.46957 15.7893 3.96086 15.4142 3.58579C15.0391 3.21071 14.5304 3 14 3H10C9.46957 3 8.96086 3.21071 8.58579 3.58579C8.21071 3.96086 8 4.46957 8 5V21"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="expertise-title" data-i18n="expertise.commercial.title">
+              Droit commercial
+            </h3>
+            <p
+              class="expertise-description"
+              data-i18n="expertise.commercial.description"
+            >
+              Négociation et rédaction de contrats, baux commerciaux,
+              recouvrement de créances et procédures adaptées.
+            </p>
+            <button class="expertise-btn" data-i18n="expertise.ohada.button">
+              En savoir plus →
+            </button>
+          </div>
+
+          <!-- Travail -->
+          <div class="expertise-card" data-expertise="travail">
+            <div class="expertise-icon">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M12 11C14.2091 11 16 9.20914 16 7C16 4.79086 14.2091 3 12 3C9.79086 3 8 4.79086 8 7C8 9.20914 9.79086 11 12 11Z"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="expertise-title" data-i18n="expertise.travail.title">
+              Droit du travail
+            </h3>
+            <p
+              class="expertise-description"
+              data-i18n="expertise.travail.description"
+            >
+              Conseil et contentieux social : contrats, licenciements,
+              négociations collectives, audit social et accidents du travail.
+            </p>
+            <button class="expertise-btn" data-i18n="expertise.ohada.button">
+              En savoir plus →
+            </button>
+          </div>
+
+          <!-- Pénal -->
+          <div class="expertise-card" data-expertise="penal">
+            <div class="expertise-icon">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M12 8V12"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M12 16H12.01"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="expertise-title" data-i18n="expertise.penal.title">
+              Droit pénal
+            </h3>
+            <p
+              class="expertise-description"
+              data-i18n="expertise.penal.description"
+            >
+              Droit pénal général et des affaires : escroquerie, abus de biens
+              sociaux, corruption, cybercriminalité et défense pénale.
+            </p>
+            <button class="expertise-btn" data-i18n="expertise.ohada.button">
+              En savoir plus →
+            </button>
+          </div>
+
+          <!-- Mines -->
+          <div class="expertise-card" data-expertise="mines">
+            <div class="expertise-icon">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M21 16V8C20.9996 7.64928 20.9071 7.30481 20.7315 7.00116C20.556 6.69751 20.3037 6.44536 20 6.27L13 2.27C12.696 2.09446 12.3511 2.00205 12 2.00205C11.6489 2.00205 11.304 2.09446 11 2.27L4 6.27C3.69626 6.44536 3.44398 6.69751 3.26846 7.00116C3.09294 7.30481 3.00036 7.64928 3 8V16C3.00036 16.3507 3.09294 16.6952 3.26846 16.9988C3.44398 17.3025 3.69626 17.5546 4 17.73L11 21.73C11.304 21.9055 11.6489 21.9979 12 21.9979C12.3511 21.9979 12.696 21.9055 13 21.73L20 17.73C20.3037 17.5546 20.556 17.3025 20.7315 16.9988C20.9071 16.6952 20.9996 16.3507 21 16Z"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M3.27002 6.96L12 12.01L20.73 6.96"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M12 22.08V12"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="expertise-title" data-i18n="expertise.mines.title">
+              Mines, pétrole & gaz
+            </h3>
+            <p
+              class="expertise-description"
+              data-i18n="expertise.mines.description"
+            >
+              Acquisitions, cessions d'actifs, obtention de titres miniers,
+              gestion de contentieux et protection des investissements.
+            </p>
+            <button class="expertise-btn" data-i18n="expertise.ohada.button">
+              En savoir plus →
+            </button>
+          </div>
+
+          <!-- Immobilier -->
+          <div class="expertise-card" data-expertise="immobilier">
+            <div class="expertise-icon">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 9L12 2L21 9V20C21 20.5304 20.7893 21.0391 20.4142 21.4142C20.0391 21.7893 19.5304 22 19 22H5C4.46957 22 3.96086 21.7893 3.58579 21.4142C3.21071 21.0391 3 20.5304 3 20V9Z"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 22V12H15V22"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="expertise-title" data-i18n="expertise.immobilier.title">
+              Immobilier
+            </h3>
+            <p
+              class="expertise-description"
+              data-i18n="expertise.immobilier.description"
+            >
+              Acquisition, cession et transfert d'actifs immobiliers en
+              conformité avec la législation locale et sécurisation des
+              transactions.
+            </p>
+            <button class="expertise-btn" data-i18n="expertise.ohada.button">
+              En savoir plus →
+            </button>
+          </div>
+
+          <!-- Contentieux -->
+          <div class="expertise-card" data-expertise="contentieux">
+            <div class="expertise-icon">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M14 2V8H20"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M16 13H8"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M16 17H8"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M10 9H9H8"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="expertise-title" data-i18n="expertise.contentieux.title">
+              Contentieux
+            </h3>
+            <p
+              class="expertise-description"
+              data-i18n="expertise.contentieux.description"
+            >
+              Stratégies contentieuses personnalisées devant toutes
+              juridictions, modes alternatifs de règlement et défense proactive.
+            </p>
+            <button class="expertise-btn" data-i18n="expertise.ohada.button">
+              En savoir plus →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values" id="valeurs">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">
+            <div class="section-label-line"></div>
+            <span data-i18n="valuesSection.label"
+              >NOS VALEURS FONDAMENTALES</span
+            >
+            <div class="section-label-line"></div>
+          </div>
+          <h2 class="section-title" data-i18n="valuesSection.title">
+            Les principes qui guident<br />notre pratique juridique
+          </h2>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"
+                  stroke="#C9A961"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 12L11 14L15 10"
+                  stroke="#C9A961"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="value-title" data-i18n="values.integrity.title">
+              Intégrité
+            </h3>
+            <p
+              class="value-description"
+              data-i18n="values.integrity.description"
+            >
+              Respect de l'éthique, honnêteté et loyauté envers nos clients et
+              partenaires dans chaque mission.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"
+                  stroke="#C9A961"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M12 6V12L16 14"
+                  stroke="#C9A961"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="value-title" data-i18n="values.availability.title">
+              Disponibilité
+            </h3>
+            <p
+              class="value-description"
+              data-i18n="values.availability.description"
+            >
+              Attention personnalisée et réactivité face aux attentes
+              spécifiques de chaque client.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 2L2 7L12 12L22 7L12 2Z"
+                  stroke="#C9A961"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M2 17L12 22L22 17"
+                  stroke="#C9A961"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M2 12L12 17L22 12"
+                  stroke="#C9A961"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="value-title" data-i18n="values.creativity.title">
+              Créativité
+            </h3>
+            <p
+              class="value-description"
+              data-i18n="values.creativity.description"
+            >
+              Adaptation aux évolutions juridiques et élaboration de solutions
+              sur-mesure innovantes.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"
+                  stroke="#C9A961"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="value-title" data-i18n="values.excellence.title">
+              Excellence
+            </h3>
+            <p
+              class="value-description"
+              data-i18n="values.excellence.description"
+            >
+              Expertise pluridisciplinaire et rigueur dans le traitement de
+              chaque dossier confié.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M16 21V5C16 4.46957 15.7893 3.96086 15.4142 3.58579C15.0391 3.21071 14.5304 3 14 3H10C9.46957 3 8.96086 3.21071 8.58579 3.58579C8.21071 3.96086 8 4.46957 8 5V21M4 7H20M4 15H20"
+                  stroke="#C9A961"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="value-title" data-i18n="values.trust.title">
+              Confiance
+            </h3>
+            <p class="value-description" data-i18n="values.trust.description">
+              Transparence des honoraires et collaboration pérenne basée sur la
+              confiance mutuelle.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 22C12 22 20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z"
+                  stroke="#C9A961"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="value-title" data-i18n="values.confidentiality.title">
+              Confidentialité
+            </h3>
+            <p
+              class="value-description"
+              data-i18n="values.confidentiality.description"
+            >
+              Engagement absolu au respect du secret professionnel et protection
+              de vos informations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Cabinet Section -->
+    <section class="about about-cabinet" id="avocats">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&h=600&fit=crop"
+              alt="Cabinet d'avocats"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="about-text">
+            <div class="section-label-simple">
+              <div class="section-label-line"></div>
+              <span data-i18n="aboutCabinet.label">LE CABINET</span>
+            </div>
+            <h2 class="about-title" data-i18n="aboutCabinet.title">
+              Cabinet d'Avocats<br />Hérold MALONGA
+            </h2>
+            <p class="about-description" data-i18n="aboutCabinet.p1">
+              Le Cabinet d'Avocats Hérold MALONGA est une structure généraliste,
+              spécialisée en conseil et contentieux. Nous accompagnons nos
+              clients dans la gestion de problématiques juridiques complexes,
+              tant en droit privé qu'en droit public, sur le territoire
+              congolais et à l'international.
+            </p>
+            <p class="about-description" data-i18n="aboutCabinet.p2">
+              Grâce à un réseau de correspondants en Afrique, Europe, Asie et
+              Amérique, nous intervenons au-delà des frontières, offrant une
+              assistance adaptée aux enjeux de la mondialisation.
+            </p>
+            <p class="about-description" data-i18n="aboutCabinet.p3">
+              Nous conseillons et défendons une clientèle variée : entreprises
+              privées, entités publiques, particuliers, groupes internationaux,
+              fonds d'investissement, établissements financiers, sociétés
+              commerciales, dirigeants et actionnaires.
+            </p>
+            <button class="expertise-btn" data-i18n="aboutCabinet.learnMore">
+              En savoir plus →
+            </button>
+            <div class="about-stats-inline">
+              <div class="stat-inline-item">
+                <div class="stat-inline-number">4</div>
+                <div class="stat-inline-label">
+                  <span data-i18n="aboutCabinet.stat1Label">Continents</span>
+                </div>
+              </div>
+              <div class="stat-inline-item">
+                <div class="stat-inline-number">17</div>
+                <div class="stat-inline-label">
+                  <span data-i18n="aboutCabinet.stat2Label">Pays OHADA</span>
+                </div>
+              </div>
+              <div class="stat-inline-item">
+                <div class="stat-inline-number">8</div>
+                <div class="stat-inline-label">
+                  <span data-i18n="aboutCabinet.stat3Label"
+                    >Domaines d\'expertise</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Lawyer Section -->
+    <section class="about about-lawyer">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <div class="section-label-simple">
+              <div class="section-label-line"></div>
+              <span data-i18n="aboutLawyer.label">FONDATEUR</span>
+            </div>
+            <h2 class="about-title" data-i18n="aboutLawyer.title">
+              Maître Hérold MALONGA
+            </h2>
+            <p class="about-description" data-i18n="aboutLawyer.p1">
+              Le cabinet est dirigé par Maître Hérold MALONGA, Avocat à la Cour,
+              inscrit au Barreau de Pointe-Noire. Il est également formateur en
+              droit, ancien 1er Secrétaire de la Conférence, alumni de l'EFB
+              Paris, membre du réseau WOLEP et consultant du World Justice
+              Project.
+            </p>
+            <p class="about-description" data-i18n="aboutLawyer.p2">
+              Titulaire d'un Master en Droit Privé et d'un diplôme de l'ENAM
+              (filière Barreau), Maître MALONGA possède une solide expérience
+              acquise en qualité de juriste puis d'avocat. Il s'entoure d'une
+              équipe de collaborateurs spécialisés, avocats, conseillers et
+              consultants, constituée selon la mission à réaliser.
+            </p>
+
+            <div class="about-credentials">
+              <div class="credential-item">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                    stroke="#C9A961"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span data-i18n="aboutLawyer.credentials.0"
+                  >Avocat à la Cour, Barreau de Pointe-Noire</span
+                >
+              </div>
+              <div class="credential-item">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                    stroke="#C9A961"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span data-i18n="aboutLawyer.credentials.1"
+                  >Ancien 1er Secrétaire de la Conférence</span
+                >
+              </div>
+              <div class="credential-item">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                    stroke="#C9A961"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span data-i18n="aboutLawyer.credentials.2"
+                  >Alumni EFB Paris</span
+                >
+              </div>
+              <div class="credential-item">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                    stroke="#C9A961"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span data-i18n="aboutLawyer.credentials.3"
+                  >Membre du réseau WOLEP</span
+                >
+              </div>
+              <div class="credential-item">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                    stroke="#C9A961"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span data-i18n="aboutLawyer.credentials.4"
+                  >Consultant World Justice Project</span
+                >
+              </div>
+              <div class="credential-item">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                    stroke="#C9A961"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span data-i18n="aboutLawyer.credentials.5"
+                  >Master en Droit Privé, diplômé ENAM</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="about-image">
+            <img src="./HM.jpeg" alt="Maître Hérold MALONGA" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-wrapper">
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <div class="section-label-simple">
+              <div class="section-label-line"></div>
+              <span data-i18n="contactSection.label">CONTACTEZ-NOUS</span>
+            </div>
+            <h2 class="contact-title" data-i18n="contactSection.title">
+              Parlons de votre projet
+            </h2>
+            <p
+              class="contact-description"
+              data-i18n="contactSection.description"
+            >
+              Notre équipe est à votre écoute pour répondre à vos questions et
+              vous accompagner dans vos démarches juridiques.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <div class="contact-icon">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z"
+                      stroke="#C9A961"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z"
+                      stroke="#C9A961"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="contact-detail-content">
+                  <h4
+                    class="contact-detail-title"
+                    data-i18n="contactSection.address.title"
+                  >
+                    Adresse
+                  </h4>
+                  <p
+                    class="contact-detail-text"
+                    data-i18n="contactSection.address.text"
+                  >
+                    Blvd Charles DE GAULLE, immeuble TPI<br />3ème étage en face
+                    de l'agence Air France<br />Pointe-Noire, République du
+                    Congo
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="contact-icon">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M22 16.92V19.92C22.0011 20.1985 21.9441 20.4742 21.8325 20.7293C21.7209 20.9845 21.5573 21.2136 21.3521 21.4019C21.1468 21.5901 20.9046 21.7335 20.6407 21.8227C20.3769 21.9119 20.0974 21.9451 19.82 21.92C16.7428 21.5856 13.787 20.5341 11.19 18.85C8.77382 17.3147 6.72533 15.2662 5.18999 12.85C3.49997 10.2412 2.44824 7.27099 2.11999 4.18C2.095 3.90347 2.12787 3.62476 2.21649 3.36162C2.30512 3.09849 2.44756 2.85669 2.63476 2.65162C2.82196 2.44655 3.0498 2.28271 3.30379 2.17052C3.55777 2.05833 3.83233 2.00026 4.10999 2H7.10999C7.5953 1.99522 8.06579 2.16708 8.43376 2.48353C8.80173 2.79999 9.04207 3.23945 9.10999 3.72C9.23662 4.68007 9.47144 5.62273 9.80999 6.53C9.94454 6.88792 9.97366 7.27691 9.8939 7.65088C9.81415 8.02485 9.62886 8.36811 9.35999 8.64L8.08999 9.91C9.51355 12.4135 11.5864 14.4864 14.09 15.91L15.36 14.64C15.6319 14.3711 15.9751 14.1858 16.3491 14.1061C16.7231 14.0263 17.1121 14.0555 17.47 14.19C18.3773 14.5286 19.3199 14.7634 20.28 14.89C20.7658 14.9585 21.2094 15.2032 21.5265 15.5775C21.8437 15.9518 22.0122 16.4296 22 16.92Z"
+                      stroke="#C9A961"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="contact-detail-content">
+                  <h4
+                    class="contact-detail-title"
+                    data-i18n="contactSection.phone.title"
+                  >
+                    Téléphone
+                  </h4>
+                  <p
+                    class="contact-detail-text"
+                    data-i18n="contactSection.phone.text"
+                  >
+                    +242 05.579.80.80 / 06.579.84.84
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="contact-icon">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z"
+                      stroke="#C9A961"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M22 6L12 13L2 6"
+                      stroke="#C9A961"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="contact-detail-content">
+                  <h4
+                    class="contact-detail-title"
+                    data-i18n="contactSection.email.title"
+                  >
+                    Email
+                  </h4>
+                  <p
+                    class="contact-detail-text"
+                    data-i18n="contactSection.email.text"
+                  >
+                    <a href="mailto:contact@avocatshm.com"
+                      >contact@avocatshm.com</a
+                    >
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="contact-icon">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"
+                      stroke="#C9A961"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M12 6V12L16 14"
+                      stroke="#C9A961"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="contact-detail-content">
+                  <h4
+                    class="contact-detail-title"
+                    data-i18n="contactSection.hours.title"
+                  >
+                    Horaires
+                  </h4>
+                  <p
+                    class="contact-detail-text"
+                    data-i18n="contactSection.hours.text"
+                  >
+                    Lun - Ven : 8h00 - 18h00<br />Sam : 9h00 - 13h00
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrapper">
+            <div class="contact-badge" data-i18n="contactSection.formBadge">
+              Réponse sous 24h
+            </div>
+            <form class="contact-form">
+              <div class="form-group">
+                <label
+                  for="name"
+                  class="form-label"
+                  data-i18n="contactSection.form.name"
+                  >Nom complet</label
+                >
+                <input
+                  type="text"
+                  id="name"
+                  class="form-input"
+                  data-i18n="contactSection.form.namePlaceholder"
+                  placeholder="Jean Dupont"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label
+                  for="companyName"
+                  class="form-label"
+                  data-i18n="contactSection.form.companyName"
+                  >Nom de l'entreprise
+                  <span style="font-weight: 400; opacity: 0.7"
+                    >(optionnel)</span
+                  ></label
+                >
+                <input
+                  type="text"
+                  id="companyName"
+                  class="form-input"
+                  data-i18n="contactSection.form.companyNamePlaceholder"
+                  placeholder="Votre entreprise"
+                />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label
+                    for="email"
+                    class="form-label"
+                    data-i18n="contactSection.form.email"
+                    >Email</label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    class="form-input"
+                    data-i18n="contactSection.form.emailPlaceholder"
+                    placeholder="jean.dupont@example.com"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label
+                    for="phone"
+                    class="form-label"
+                    data-i18n="contactSection.form.phone"
+                    >Téléphone</label
+                  >
+                  <input
+                    type="tel"
+                    id="phone"
+                    class="form-input"
+                    data-i18n="contactSection.form.phonePlaceholder"
+                    placeholder="+242 06 XXX XX XX"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label
+                  for="subject"
+                  class="form-label"
+                  data-i18n="contactSection.form.subject"
+                  >Domaine juridique</label
+                >
+                <select id="subject" class="form-select" required>
+                  <option
+                    value=""
+                    data-i18n="contactSection.form.subjectPlaceholder"
+                  >
+                    Sélectionnez un domaine
+                  </option>
+                  <option
+                    value="ohada"
+                    data-i18n="contactSection.form.subjectOptions.ohada"
+                  >
+                    Droit OHADA
+                  </option>
+                  <option
+                    value="societes"
+                    data-i18n="contactSection.form.subjectOptions.societes"
+                  >
+                    Droit des sociétés
+                  </option>
+                  <option
+                    value="commercial"
+                    data-i18n="contactSection.form.subjectOptions.commercial"
+                  >
+                    Droit commercial
+                  </option>
+                  <option
+                    value="travail"
+                    data-i18n="contactSection.form.subjectOptions.travail"
+                  >
+                    Droit du travail
+                  </option>
+                  <option
+                    value="penal"
+                    data-i18n="contactSection.form.subjectOptions.penal"
+                  >
+                    Droit pénal
+                  </option>
+                  <option
+                    value="mines"
+                    data-i18n="contactSection.form.subjectOptions.mines"
+                  >
+                    Mines, pétrole & gaz
+                  </option>
+                  <option
+                    value="immobilier"
+                    data-i18n="contactSection.form.subjectOptions.immobilier"
+                  >
+                    Immobilier
+                  </option>
+                  <option
+                    value="contentieux"
+                    data-i18n="contactSection.form.subjectOptions.contentieux"
+                  >
+                    Contentieux
+                  </option>
+                  <option
+                    value="autre"
+                    data-i18n="contactSection.form.subjectOptions.autre"
+                  >
+                    Autre
+                  </option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label
+                  for="message"
+                  class="form-label"
+                  data-i18n="contactSection.form.message"
+                  >Message</label
+                >
+                <textarea
+                  id="message"
+                  class="form-textarea"
+                  data-i18n="contactSection.form.messagePlaceholder"
+                  placeholder="Décrivez votre situation..."
+                  rows="4"
+                  required
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn-submit"
+                data-i18n="contactSection.form.submit"
+              >
+                Envoyer le message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column footer-column-brand">
+            <div class="footer-brand-content">
+              <div class="footer-logo">
+                <img
+                  src="./Gemini_Generated_Image_vhjcaavhjcaavhjc-removebg-preview.png"
+                  alt="Hérold MALONGA Logo"
+                />
+              </div>
+              <p class="footer-description" data-i18n="footer.description">
+                Cabinet d'avocats spécialisé en droit OHADA et droit des affaires
+                en Afrique centrale
+              </p>
+            </div>
+            <div class="footer-social">
+              <a
+                href="https://www.linkedin.com/in/herold-armand-malonga-b2a30078/"
+                target="_blank"
+                class="social-link"
+              >
+                <svg
+                  width="14"
+                  height="16"
+                  viewBox="0 0 14 16"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M13 1H0.996875C0.446875 1 0 1.45313 0 2.00938V13.9906C0 14.5469 0.446875 15 0.996875 15H13C13.55 15 14 14.5469 14 13.9906V2.00938C14 1.45313 13.55 1 13 1ZM4.23125 13H2.15625V6.31875H4.23438V13H4.23125ZM3.19375 5.40625C2.52812 5.40625 1.99063 4.86563 1.99063 4.20312C1.99063 3.54062 2.52812 3 3.19375 3C3.85625 3 4.39687 3.54062 4.39687 4.20312C4.39687 4.86875 3.85937 5.40625 3.19375 5.40625ZM12.0094 13H9.93437V9.75C9.93437 8.975 9.91875 7.97813 8.85625 7.97813C7.775 7.97813 7.60938 8.82188 7.60938 9.69375V13H5.53438V6.31875H7.525V7.23125H7.55312C7.83125 6.70625 8.50938 6.15312 9.51875 6.15312C11.6188 6.15312 12.0094 7.5375 12.0094 9.3375V13Z"
+                    fill="white"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="social-link">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M14.3553 4.74149C14.3655 4.88362 14.3655 5.02577 14.3655 5.1679C14.3655 9.5029 11.066 14.4978 5.03553 14.4978C3.17766 14.4978 1.45178 13.9597 0 13.0258C0.263969 13.0562 0.51775 13.0664 0.791875 13.0664C2.32484 13.0664 3.73603 12.5486 4.86294 11.6654C3.42131 11.6349 2.21319 10.6907 1.79694 9.39124C2 9.42168 2.20303 9.44199 2.41625 9.44199C2.71066 9.44199 3.00509 9.40137 3.27919 9.33034C1.77666 9.02574 0.649719 7.70596 0.649719 6.11205V6.07146C1.08625 6.31512 1.59391 6.4674 2.13194 6.48768C1.24869 5.89884 0.670031 4.89377 0.670031 3.75671C0.670031 3.14759 0.832438 2.58921 1.11672 2.1019C2.73094 4.09174 5.15734 5.39121 7.87813 5.53337C7.82738 5.28971 7.79691 5.03593 7.79691 4.78212C7.79691 2.97499 9.25884 1.50293 11.0761 1.50293C12.0202 1.50293 12.873 1.89887 13.472 2.53846C14.2131 2.39634 14.9238 2.12221 15.5533 1.74659C15.3096 2.50802 14.7918 3.14762 14.1116 3.55368C14.7715 3.48265 15.4111 3.29987 15.9999 3.04609C15.5533 3.6958 14.9949 4.27446 14.3553 4.74149Z"
+                    fill="white"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="social-link">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M15.75 8C15.75 3.71875 12.2812 0.25 8 0.25C3.71875 0.25 0.25 3.71875 0.25 8C0.25 11.8681 3.08406 15.0744 6.78906 15.6562V10.2403H4.82031V8H6.78906V6.2925C6.78906 4.35031 7.94531 3.2775 9.71625 3.2775C10.5644 3.2775 11.4513 3.42875 11.4513 3.42875V5.335H10.4738C9.51125 5.335 9.21094 5.9325 9.21094 6.54531V8H11.3603L11.0166 10.2403H9.21094V15.6562C12.9159 15.0744 15.75 11.8681 15.75 8Z"
+                    fill="white"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3 class="footer-title">
+              <span data-i18n="footer.cabinet.title">Cabinet</span>
+            </h3>
+            <ul class="footer-links">
+              <li><a href="#avocats">À propos</a></li>
+              <li><a href="#expertise">Expertises</a></li>
+              <li><a href="#valeurs">Valeurs</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3 class="footer-title">
+              <span data-i18n="footer.expertises.title">Expertises</span>
+            </h3>
+            <ul class="footer-links">
+              <li><a href="#expertise">Droit OHADA</a></li>
+              <li><a href="#expertise">Droit des sociétés</a></li>
+              <li><a href="#expertise">Droit commercial</a></li>
+              <li><a href="#expertise">Droit du travail</a></li>
+              <li><a href="#expertise">Contentieux</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copyright" data-i18n="footer.copyright">
+            © 2024 Cabinet Hérold MALONGA. Tous droits réservés.
+          </p>
+          <div class="footer-legal">
+            <a href="#">Mentions légales</a>
+            <a href="#">Politique de confidentialité</a>
+            <a href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal for Expertise Details -->
+    <div class="modal" id="expertiseModal">
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <img class="modal-watermark modal-watermark-br" src="./logo_symbol.png" alt="Logo Watermark" />
+        <img class="modal-watermark modal-watermark-tl" src="./logo_symbol.png" alt="Logo Watermark" />
+        <img class="modal-watermark modal-watermark-tr" src="./logo_symbol.png" alt="Logo Watermark" />
+        <img class="modal-watermark modal-watermark-bl" src="./logo_symbol.png" alt="Logo Watermark" />
+        <button class="modal-close">&times;</button>
+        <div class="modal-body" id="modalBody">
+          <!-- Content will be dynamically inserted -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal for About Cabinet Details -->
+    <div class="modal" id="aboutCabinetModal">
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <img class="modal-watermark modal-watermark-br" src="./logo_symbol.png" alt="Logo Watermark" />
+        <img class="modal-watermark modal-watermark-tl" src="./logo_symbol.png" alt="Logo Watermark" />
+        <img class="modal-watermark modal-watermark-tr" src="./logo_symbol.png" alt="Logo Watermark" />
+        <img class="modal-watermark modal-watermark-bl" src="./logo_symbol.png" alt="Logo Watermark" />
+        <button class="modal-close">&times;</button>
+        <div class="modal-body">
+          <div class="modal-description">
+              <h3>Domaines d'intervention</h3>
+              <p>Nous conseillons et défendons une clientèle variée : entreprises privées, entités publiques, particuliers, groupes internationaux, fonds d'investissement, établissements financiers, sociétés commerciales, dirigeants et actionnaires.</p>
+              
+              <ul>
+                <li>Droit des affaires : création de sociétés, fusions-acquisitions, partenariats stratégiques</li>
+                <li>Secteur énergie : négociation de contrats, gestion de litiges liés aux ressources naturelles</li>
+                <li>Finance et banque : conformité réglementaire, structuration de financements</li>
+                <li>Télécommunications : autorisations administratives, protection des données</li>
+                <li>Droit immobilier : acquisitions, baux, contentieux locatifs</li>
+                <li>Droit public : marchés publics, relations avec les administrations</li>
+              </ul>
+
+              <h3>Nos clients</h3>
+              <p>Nous accompagnons aussi bien des acteurs locaux que des partenaires internationaux. Nos interventions couvrent des missions telles que la défense dans des contentieux commerciaux, le conseil en structuration d'investissements ou la représentation devant les juridictions.</p>
+
+              <h3>Missions principales</h3>
+              <ul>
+                <li>Assistance juridique et contentieuse : gestion de litiges, résolution amiable ou judiciaire</li>
+                <li>Représentation : devant les autorités administratives et judiciaires</li>
+                <li>Conseil et rédaction d'actes : élaboration de contrats, protocoles d'accord</li>
+                <li>Veille et audit juridique : analyse des risques, suivi réglementaire</li>
+              </ul>
+
+              <h3>Politiques du Cabinet</h3>
+              <h4 style="font-weight: 600; margin-top: 16px;">Facturation</h4>
+              <p>Nous pratiquons des honoraires transparents, adaptés à la nature de chaque mission : taux horaire ou forfait. Un devis estimatif est systématiquement proposé, précisé par une lettre de mission qui détaille l'intervention et le mode de calcul des honoraires. Selon les cas, un honoraire de résultat peut compléter la rémunération. Une provision est demandée à l'ouverture du dossier.</p>
+
+              <h4 style="font-weight: 600; margin-top: 16px;">Relation client</h4>
+              <p>Notre approche repose sur l'écoute active et la compréhension des besoins. Nous investissons dans la communication et la formation continue pour garantir un suivi efficace des dossiers et proposer des solutions innovantes. La relation de confiance est au cœur de notre démarche, favorisée par la transparence et la qualité de l'information.</p>
+            </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
